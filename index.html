@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erasmus Coimbra - Simão</title>
+    <style>
+        body { font-family: system-ui, sans-serif; color: #1a1a1a; margin: 0; padding: 0; background-color: #f9fafb; }
+        header { background-color: #ffffff; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); position: sticky; top: 0; }
+        header h1 { margin: 0; font-size: 1.5rem; color: #0056b3; }
+        nav { display: flex; gap: 20px; }
+        nav a { color: #4b5563; text-decoration: none; font-weight: 500; }
+        nav a:hover { color: #0056b3; }
+        .hero { text-align: center; padding: 80px 20px; background-color: #0056b3; color: white; }
+        .hero h2 { font-size: 2.5rem; margin-bottom: 15px; }
+        .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto; opacity: 0.9; line-height: 1.5; }
+        main { max-width: 1000px; margin: 0 auto; padding: 50px 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 60px; }
+        .card { background-color: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .card h3 { color: #0056b3; margin-top: 0; font-size: 1.4rem; }
+        .card p { line-height: 1.6; color: #4b5563; }
+        .diario-header { font-size: 1.8rem; color: #1a1a1a; border-bottom: 2px solid #e5e7eb; padding-bottom: 10px; margin-bottom: 30px; }
+        .diario-list { display: flex; flex-direction: column; gap: 20px; }
+        .article { background-color: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .article.blue { border-left: 5px solid #0056b3; }
+        .article.green { border-left: 5px solid #10b981; }
+        .article-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .article-header h4 { margin: 0; font-size: 1.2rem; color: #111827; }
+        .date-badge { color: #6b7280; font-size: 0.9rem; background-color: #f3f4f6; padding: 4px 8px; border-radius: 4px; }
+        .article p { margin: 0; color: #4b5563; line-height: 1.6; }
+        footer { background-color: #1f2937; color: #9ca3af; text-align: center; padding: 40px 20px; margin-top: 40px; }
+        footer p { margin: 0; font-size: 1.1rem; color: white; }
+        footer span { font-size: 0.9rem; margin-top: 10px; display: block; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Erasmus 2026 🌍</h1>
+        <nav>
+            <a href="#sobre">Sobre Mim</a>
+            <a href="#cidade">A Cidade</a>
+            <a href="#diario">Diário de Bordo</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>A Minha Experiência Erasmus</h2>
+        <p>Um semestre de descobertas, desenvolvimento académico e novas amizades.</p>
+    </section>
+
+    <main>
+        <div class="grid">
+            <div id="sobre" class="card">
+                <h3>👋 O Estudante</h3>
+                <p>Olá! Chamo-me Simão e criei este espaço para documentar a minha jornada. O programa Erasmus é mais do que estudar fora; é uma imersão cultural completa que contribui para o meu crescimento pessoal e profissional.</p>
+            </div>
+
+            <div id="cidade" class="card">
+                <h3>📍 O Destino: Coimbra</h3>
+                <p>Estudar na cidade dos estudantes! Entre a Universidade histórica, o Rio Mondego e as ricas tradições académicas, partilho aqui os melhores momentos vividos nesta cidade incrível de Portugal.</p>
+            </div>
+        </div>
+
+        <section id="diario">
+            <h3 class="diario-header">Diário de Bordo & Relatórios</h3>
+            
+            <div class="diario-list">
+                <article class="article blue">
+                    <div class="article-header">
+                        <h4>Primeira Semana de Integração 📚</h4>
+                        <span class="date-badge">15 Março 2026</span>
+                    </div>
+                    <p>Conheci o campus e os meus novos colegas de diferentes partes da Europa. A adaptação a um novo sistema de ensino tem sido um desafio interessante e muito enriquecedor.</p>
+                </article>
+
+                <article class="article green">
+                    <div class="article-header">
+                        <h4>Visita à Biblioteca Joanina 🏛️</h4>
+                        <span class="date-badge">22 Março 2026</span>
+                    </div>
+                    <p>Uma experiência cultural inesquecível. A arquitetura e a história deste lugar são fascinantes e enriquecem muito a componente cultural deste projeto de mobilidade.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Erasmus - Simão</p>
+        <span>Hospedado no GitHub Pages</span>
+    </footer>
+
+</body>
+</html>
